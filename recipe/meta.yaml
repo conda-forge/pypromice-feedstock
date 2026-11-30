@@ -1,6 +1,6 @@
 {% set python_min = "3.10" %}
 {% set name = "pypromice" %}
-{% set version = "1.13.2" %}
+{% set version = "1.13.3" %}
 
 package:
   name: {{ name|lower }}
@@ -8,7 +8,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/{{ name }}-{{ version }}.tar.gz
-  sha256: c34209ec7a88aab7883f61c6cbc086e5e77bc0b2821db852afcf51fc0487ca47
+  sha256: 89327e9deb491a67f206de10de2203f565899ca32fc2943ea31129caef108801
 
 build:
   entry_points:
